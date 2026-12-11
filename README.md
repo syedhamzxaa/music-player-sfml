@@ -1,7 +1,12 @@
 # Music Player (SFML + Doubly Linked List)
 
-A small desktop music player I made for my Data Structures course (4th semester).
-The playlist is a **doubly linked list** that I wrote myself (`Playlist.h` / `Playlist.cpp`), and the window and audio use SFML.
+A small desktop music player made as a **group project of three** for the Data Structures and Algorithms Lab
+(4th semester, Spring 2025). The playlist is a **doubly linked list** (`Playlist.h` / `Playlist.cpp`) and the window and audio use SFML.
+
+## Group project
+This was a group project. I worked on it together with two classmates, and the work was split between the three of us
+(the playlist operations, file handling and the player controls). Thanks to both of them.
+The project report is in [`docs/project-report.pdf`](docs/project-report.pdf).
 
 ## Features
 - Add a song by name, remove a song by title
