@@ -1,0 +1,9 @@
+*.o
+*.exe
+*.dll
+Makefile.win
+*.layout
+*.dev
+songs/*.wav
+fonts/*.ttf
+fonts/*.TTF
